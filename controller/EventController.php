@@ -243,7 +243,7 @@ class EventController
             return;
             }
 
-        if ($_SESSION['tipo_usuario'] !== 'organizador' || $_SESSION['tipo_usuario'] !== 'admin') {
+        if ($_SESSION['tipo_usuario'] !== 'organizador' || $_SESSION['tipo_usuario'] === 'admin') {
             $this->redirectWithError("../index.php", "Error, no tiene autorización.");
             return;
         }
